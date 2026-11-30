@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/aravindmohanraj-13/leetcode/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/aravindmohanraj-13/leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/aravindmohanraj-13/leetcode/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/aravindmohanraj-13/leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/aravindmohanraj-13/leetcode/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/aravindmohanraj-13/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/aravindmohanraj-13/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/aravindmohanraj-13/leetcode/tree/master/0015-3sum) |
+| [0056-merge-intervals](https://github.com/aravindmohanraj-13/leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/aravindmohanraj-13/leetcode/tree/master/0088-merge-sorted-array) |
 | [0389-find-the-difference](https://github.com/aravindmohanraj-13/leetcode/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aravindmohanraj-13/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -402,4 +404,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/aravindmohanraj-13/leetcode/tree/master/0547-number-of-provinces) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/aravindmohanraj-13/leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
