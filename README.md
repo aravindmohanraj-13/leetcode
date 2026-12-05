@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/aravindmohanraj-13/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0300-longest-increasing-subsequence](https://github.com/aravindmohanraj-13/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/aravindmohanraj-13/leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/aravindmohanraj-13/leetcode/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/aravindmohanraj-13/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aravindmohanraj-13/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0463-island-perimeter](https://github.com/aravindmohanraj-13/leetcode/tree/master/0463-island-perimeter) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/aravindmohanraj-13/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/aravindmohanraj-13/leetcode/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/aravindmohanraj-13/leetcode/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/aravindmohanraj-13/leetcode/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/aravindmohanraj-13/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0518-coin-change-ii](https://github.com/aravindmohanraj-13/leetcode/tree/master/0518-coin-change-ii) |
 | [0877-stone-game](https://github.com/aravindmohanraj-13/leetcode/tree/master/0877-stone-game) |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/aravindmohanraj-13/leetcode/tree/master/0112-path-sum) |
+| [0322-coin-change](https://github.com/aravindmohanraj-13/leetcode/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/aravindmohanraj-13/leetcode/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/aravindmohanraj-13/leetcode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/aravindmohanraj-13/leetcode/tree/master/0695-max-area-of-island) |
@@ -463,10 +466,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/aravindmohanraj-13/leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/aravindmohanraj-13/leetcode/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/aravindmohanraj-13/leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/aravindmohanraj-13/leetcode/tree/master/0518-coin-change-ii) |
 ## Longest Common Subsequence
 |  |
