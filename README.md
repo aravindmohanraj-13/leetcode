@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/aravindmohanraj-13/leetcode/tree/master/0022-generate-parentheses) |
 | [0071-simplify-path](https://github.com/aravindmohanraj-13/leetcode/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/aravindmohanraj-13/leetcode/tree/master/0125-valid-palindrome) |
+| [0171-excel-sheet-column-number](https://github.com/aravindmohanraj-13/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/aravindmohanraj-13/leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/aravindmohanraj-13/leetcode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/aravindmohanraj-13/leetcode/tree/master/0383-ransom-note) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/aravindmohanraj-13/leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/aravindmohanraj-13/leetcode/tree/master/0066-plus-one) |
+| [0171-excel-sheet-column-number](https://github.com/aravindmohanraj-13/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/aravindmohanraj-13/leetcode/tree/master/0231-power-of-two) |
 | [0523-continuous-subarray-sum](https://github.com/aravindmohanraj-13/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0633-sum-of-square-numbers](https://github.com/aravindmohanraj-13/leetcode/tree/master/0633-sum-of-square-numbers) |
